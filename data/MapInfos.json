@@ -1,9 +1,13 @@
 [
 null,
-{"id":1,"expanded":true,"name":"Introdução","order":1,"parentId":0,"scrollX":1638,"scrollY":1016},
-{"id":2,"expanded":true,"name":"Quarto Do Aventureiro","order":2,"parentId":1,"scrollX":1638,"scrollY":1016},
-{"id":3,"expanded":true,"name":"Hero's House","order":3,"parentId":2,"scrollX":1638,"scrollY":1016},
-{"id":4,"expanded":false,"name":"World Area 1 (UNUSED)","order":4,"parentId":3,"scrollX":1638,"scrollY":1016},
-{"id":5,"expanded":true,"name":"MAP005","order":5,"parentId":3,"scrollX":1914,"scrollY":2328},
-{"id":6,"expanded":false,"name":"MAP006 (UNUSED)","order":6,"parentId":5,"scrollX":2218,"scrollY":2034}
+{"id":1,"expanded":true,"name":"Introdução","order":1,"parentId":0,"scrollX":650.4,"scrollY":366},
+{"id":2,"expanded":true,"name":"Quarto Do Aventureiro","order":2,"parentId":1,"scrollX":1084,"scrollY":610},
+{"id":3,"expanded":false,"name":"Hero's House","order":3,"parentId":2,"scrollX":1084,"scrollY":610},
+{"id":4,"expanded":false,"name":"World Area 1 (UNUSED)","order":4,"parentId":3,"scrollX":1068,"scrollY":814},
+{"id":5,"expanded":true,"name":"Vila Central","order":5,"parentId":3,"scrollX":2072,"scrollY":1822},
+{"id":6,"expanded":false,"name":"MAP006 (UNUSED)","order":6,"parentId":5,"scrollX":1424,"scrollY":3048},
+{"id":7,"expanded":false,"name":"Floresta da Curiosidade (BETA)","order":7,"parentId":5,"scrollX":832,"scrollY":640},
+{"id":8,"expanded":true,"name":"Travesia/Ponte (Vila Central <-> Floresta da Curiosidade)","order":8,"parentId":5,"scrollX":832,"scrollY":640},
+{"id":9,"expanded":false,"name":"Floresta da Curiosidade","order":9,"parentId":8,"scrollX":1424,"scrollY":792},
+{"id":10,"expanded":true,"name":"Loja Da Vila","order":10,"parentId":5,"scrollX":650.4,"scrollY":366}
 ]
